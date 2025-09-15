@@ -1,36 +1,132 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# IPL T20 Live Dashboard
 
-## Getting Started
+A responsive dashboard application that displays real-time IPL T20 match information.
 
-First, run the development server:
+## Prerequisites
+
+- Node.js 22.16.0 (use `.nvmrc` file with `nvm use`)
+- npm
+
+## Quick Start
+
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd ipl-dashboard
+   ```
+
+2. **Use the correct Node.js version**
+   ```bash
+   # Use the Node.js version specified in .nvmrc
+   nvm use
+   
+   # If you don't have nvm, install Node.js 22.16.0 manually
+   ```
+
+3. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+4. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+
+5. **Open your browser**
+   Navigate to [http://localhost:3000](http://localhost:3000)
+
+## Build & Production
+
+### Development Commands
 
 ```bash
+# Start development server
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build for production
+npm run build
+
+# Start production server
+npm start
+
+# Run linting
+npm run lint
+
+# Fix linting issues
+npm run lint:fix
+
+# Type checking
+npm run type-check
+
+# Preview production build
+npm run preview
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Production Build
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Build the application**
+   ```bash
+   npm run build
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Start production server**
+   ```bash
+   npm start
+   ```
 
-## Learn More
+3. **Or preview the build locally**
+   ```bash
+   npm run preview
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+## Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Vercel (Recommended)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. **Build the project first**
+   ```bash
+   npm run build
+   ```
 
-## Deploy on Vercel
+2. **Push to GitHub**
+   ```bash
+   git add .
+   git commit -m "Initial commit"
+   git push origin main
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+3. **Deploy on Vercel**
+   - Connect your GitHub repository to Vercel
+   - Vercel will automatically detect Next.js and deploy
+   - Your app will be available at `https://your-app.vercel.app`
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Troubleshooting
+
+### Common Issues
+
+1. **Node.js version issues**
+   ```bash
+   # Check your Node.js version
+   node --version
+   
+   # Use the .nvmrc file to switch to the correct version
+   nvm use
+   
+   # If nvm doesn't work, install the correct version manually
+   nvm install 22.16.0
+   nvm use 22.16.0
+   ```
+
+2. **Build failures**
+   ```bash
+   # Clear Next.js cache
+   rm -rf .next
+   
+   # Reinstall dependencies
+   rm -rf node_modules package-lock.json
+   npm install
+   
+   # Try building again
+   npm run build
+   ```
